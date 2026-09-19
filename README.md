@@ -1,4 +1,12 @@
-# 🎄 Advent Of Code
+# Advent of Code [![MIT License](https://img.shields.io/badge/license-MIT-22c55e.svg)](LICENSE)
+
+Multi-year solutions to [Advent of Code](https://adventofcode.com/), written in
+C, Rust, Java, and JavaScript.
+
+## Motivation
+
+Each year is a chance to solve the same style of puzzle with a different
+language, practice unfamiliar tools, and keep a visible record of progress.
 
 ## Usage
 
@@ -6,7 +14,10 @@
 ./solve -y 2025 -d 01
 ```
 
-## 📁 2025 Tasks List (24/24)
+Place your personal puzzle input in the selected day's directory as
+`input.txt`. Inputs are intentionally not committed.
+
+## 2025 — JavaScript (24/24)
 
 | Day | Name                                                        | Stars |
 | --- | ----------------------------------------------------------- | ----- |
@@ -23,7 +34,7 @@
 | 11  | [Reactor](https://adventofcode.com/2025/day/11)             | ⭐⭐  |
 | 12  | [Christmas Tree Farm](https://adventofcode.com/2025/day/12) | ⭐⭐  |
 
-## 📁 2024 Tasks List (50/50)
+## 2024 — Java (50/50)
 
 | Day | Name                                                           | Stars |
 | --- | -------------------------------------------------------------- | ----- |
@@ -53,13 +64,13 @@
 | 24  | [Crossed Wires](https://adventofcode.com/2024/day/24)          | ⭐⭐  |
 | 25  | [Code Chronicle](https://adventofcode.com/2024/day/25)         | ⭐⭐  |
 
-## 📁 2023 Tasks List (8/50)
+## 2023 — Rust (2/50)
 
 | Day | Name                                               | Stars |
 | --- | -------------------------------------------------- | ----- |
 | 1   | [Trebuchet?!](https://adventofcode.com/2023/day/1) | ⭐⭐  |
 
-## 📁 2015 Tasks List (4/50)
+## 2015 — C (4/50)
 
 | Day | Name                                                                     | Stars |
 | --- | ------------------------------------------------------------------------ | ----- |
