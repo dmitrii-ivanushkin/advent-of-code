@@ -97,7 +97,7 @@ public class Solver {
   }
 
   public String partOne(boolean supportsConcat) {
-    loadInput("2024/Day07/mockupInput.txt");
+    loadInput("2024/Day07/input.txt");
     createInputMap();
     long resultsCount = 0;
 

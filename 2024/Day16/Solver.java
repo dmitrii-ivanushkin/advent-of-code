@@ -198,7 +198,7 @@ public class Solver {
     }
 
     public String partOne() {
-      loadInput("2024/Day16/mockupInput.txt");
+      loadInput("2024/Day16/input.txt");
 
       fillGrid();
 
@@ -220,7 +220,7 @@ public class Solver {
     }
 
   public String partTwo() {
-    loadInput("2024/Day16/mockupInput.txt");
+    loadInput("2024/Day16/input.txt");
 
     fillGrid();
 

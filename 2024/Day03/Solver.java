@@ -24,7 +24,7 @@ public class Solver {
   }
 
   public String partOne(boolean partTwoEnabled) {
-    loadInput("2024/Day03/mockupInput.txt");
+    loadInput("2024/Day03/input.txt");
     List<Integer> muls = new ArrayList<>();
     boolean mulEnabled = true;
 
