@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 
 YEAR=""
 DAY=""
@@ -37,6 +37,9 @@ elif [[ "$YEAR" -eq 2024 ]]; then
 elif [[ "$YEAR" -eq 2025 ]]; then
   node "$YEAR/Day$DAY/main.js"
 
+elif [[ "$YEAR" -eq 2026 ]]; then
+  (cd "$YEAR" && go run . "$DAY") || exit 1
+
 elif [[ "$YEAR" -eq 2015 ]]; then
   gcc "$YEAR/utils/"*.c "$YEAR/Day$DAY/"*.c -o "out/${YEAR}_day${DAY}"
   if [[ $? -ne 0 ]]; then
@@ -49,4 +52,3 @@ else
   echo "Unsupported year: $YEAR"
   exit 1
 fi
-

@@ -1,7 +1,7 @@
 # Advent of Code [![MIT License](https://img.shields.io/badge/license-MIT-22c55e.svg)](LICENSE)
 
 Multi-year solutions to [Advent of Code](https://adventofcode.com/), written in
-C, Rust, Java, and JavaScript.
+C, Rust, Java, JavaScript and Go.
 
 ## Motivation
 
@@ -16,6 +16,12 @@ language, practice unfamiliar tools, and keep a visible record of progress.
 
 Place your personal puzzle input in the selected day's directory as
 `input.txt`. Inputs are intentionally not committed.
+
+## 2026 — Go (2/24)
+
+| Day | Name                                                        | Stars |
+| --- | ----------------------------------------------------------- | ----- |
+| 1   | [Dusty Shed](https://adventofcode.com/2026/day/1)      | ⭐⭐  |
 
 ## 2025 — JavaScript (24/24)
 
