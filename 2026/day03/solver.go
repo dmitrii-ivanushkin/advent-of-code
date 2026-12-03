@@ -36,6 +36,31 @@ func solvePartTwo(lines []string) string {
 			if c != '#' {
 				continue
 			}
+
+			for k, other := range lines {
+				for l, c := range other {
+					if c != '#' || (i == k && j == l) {
+						continue
+					}
+
+					x3 := k + (l - j)
+					y3 := l - (k - i)
+
+					x4 := i + (l - j)
+					y4 := j - (k - i)
+
+					if x3 < 0 || x3 >= len(lines) ||
+						x4 < 0 || x4 >= len(lines) ||
+						y3 < 0 || y3 >= len(line) ||
+						y4 < 0 || y4 >= len(line) {
+						continue
+					}
+
+					if lines[x3][y3] == '#' && lines[x4][y4] == '#' {
+						result += 1
+					}
+				}
+			}
 		}
 	}
 

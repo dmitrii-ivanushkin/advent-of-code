@@ -6,7 +6,7 @@ import (
 )
 
 func Run() error {
-	input, err := utils.ReadLines("day03/mockup.txt")
+	input, err := utils.ReadLines("day03/input.txt")
 	if err != nil {
 		return err
 	}
