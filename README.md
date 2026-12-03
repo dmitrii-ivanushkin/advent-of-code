@@ -22,7 +22,8 @@ Place your personal puzzle input in the selected day's directory as
 | Day | Name                                                        | Stars |
 | --- | ----------------------------------------------------------- | ----- |
 | 1   | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ⭐⭐  |
-| 1   | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐⭐  |
+| 2   | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐⭐  |
+| 3   | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ⭐    |
 
 ## 2025 — JavaScript (24/24)
 
