@@ -1,7 +1,7 @@
 # Advent of Code [![MIT License](https://img.shields.io/badge/license-MIT-22c55e.svg)](LICENSE)
 
 Multi-year solutions to [Advent of Code](https://adventofcode.com/), written in
-C, Rust, Java, JavaScript and Go.
+Java, JavaScript and Go.
 
 ## Motivation
 
@@ -73,16 +73,3 @@ Place your personal puzzle input in the selected day's directory as
 | 23  | [LAN Party](https://adventofcode.com/2024/day/23)              | ⭐⭐  |
 | 24  | [Crossed Wires](https://adventofcode.com/2024/day/24)          | ⭐⭐  |
 | 25  | [Code Chronicle](https://adventofcode.com/2024/day/25)         | ⭐⭐  |
-
-## 2023 — Rust (2/50)
-
-| Day | Name                                               | Stars |
-| --- | -------------------------------------------------- | ----- |
-| 1   | [Trebuchet?!](https://adventofcode.com/2023/day/1) | ⭐⭐  |
-
-## 2015 — C (4/50)
-
-| Day | Name                                                                     | Stars |
-| --- | ------------------------------------------------------------------------ | ----- |
-| 1   | [Not Quite Lisp](https://adventofcode.com/2015/day/1)                    | ⭐⭐  |
-| 2   | [I Was Told There Would Be No Math](https://adventofcode.com/2015/day/2) | ⭐⭐  |

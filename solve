@@ -27,10 +27,7 @@ fi
 
 mkdir -p out
 
-if [[ "$YEAR" -eq 2023 ]]; then
-  (cd "$YEAR" && cargo run -- "$DAY") || exit 1
-
-elif [[ "$YEAR" -eq 2024 ]]; then
+if [[ "$YEAR" -eq 2024 ]]; then
   javac "$YEAR/utils/FileUtils.java" "$YEAR/Day$DAY/"*.java -d out || exit 1
   java -cp out "Day$DAY.Main"
 
@@ -39,14 +36,6 @@ elif [[ "$YEAR" -eq 2025 ]]; then
 
 elif [[ "$YEAR" -eq 2026 ]]; then
   (cd "$YEAR" && go run . "$DAY") || exit 1
-
-elif [[ "$YEAR" -eq 2015 ]]; then
-  gcc "$YEAR/utils/"*.c "$YEAR/Day$DAY/"*.c -o "out/${YEAR}_day${DAY}"
-  if [[ $? -ne 0 ]]; then
-    echo "C compilation failed."
-    exit 1
-  fi
-  "./out/${YEAR}_day${DAY}"
 
 else
   echo "Unsupported year: $YEAR"
