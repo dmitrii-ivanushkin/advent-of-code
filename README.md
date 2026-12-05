@@ -17,7 +17,7 @@ language, practice unfamiliar tools, and keep a visible record of progress.
 Place your personal puzzle input in the selected day's directory as
 `input.txt`. Inputs are intentionally not committed.
 
-## 2026 — Go (8/24)
+## 2026 — Go (10/24)
 
 | Day | Name                                                        | Stars |
 | --- | ----------------------------------------------------------- | ----- |
