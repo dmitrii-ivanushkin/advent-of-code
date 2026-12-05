@@ -17,13 +17,14 @@ language, practice unfamiliar tools, and keep a visible record of progress.
 Place your personal puzzle input in the selected day's directory as
 `input.txt`. Inputs are intentionally not committed.
 
-## 2026 — Go (6/24)
+## 2026 — Go (8/24)
 
 | Day | Name                                                        | Stars |
 | --- | ----------------------------------------------------------- | ----- |
 | 1   | [Dusty Shed](https://adventofcode.com/2026/day/1)           | ⭐⭐  |
 | 2   | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐⭐  |
 | 3   | [Foggy Forest](https://adventofcode.com/2026/day/3)         | ⭐⭐  |
+| 4   | [Perilous Pier](https://adventofcode.com/2026/day/4)        | ⭐⭐  |
 
 ## 2025 — JavaScript (24/24)
 

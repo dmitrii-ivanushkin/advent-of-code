@@ -4,6 +4,7 @@ import (
 	"aoc2026/day01"
 	"aoc2026/day02"
 	"aoc2026/day03"
+	"aoc2026/day04"
 	"fmt"
 	"os"
 )
@@ -22,6 +23,8 @@ func main() {
 		err = day02.Run()
 	case "03":
 		err = day03.Run()
+	case "04":
+		err = day04.Run()
 	default:
 		err = fmt.Errorf("unknown day: %s", os.Args[1])
 	}
