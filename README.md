@@ -17,7 +17,7 @@ language, practice unfamiliar tools, and keep a visible record of progress.
 Place your personal puzzle input in the selected day's directory as
 `input.txt`. Inputs are intentionally not committed.
 
-## 2026 — Go (16/24)
+## 2026 — Go (22/24)
 
 | Day | Name                                                        | Stars |
 | --- | ----------------------------------------------------------- | ----- |
@@ -29,6 +29,9 @@ Place your personal puzzle input in the selected day's directory as
 | 6   | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | ⭐⭐  |
 | 7   | [Lava Flows](https://adventofcode.com/2026/day/7)           | ⭐⭐  |
 | 8   | [Word Pass](https://adventofcode.com/2026/day/8)            | ⭐⭐  |
+| 9   | [Peaceful Parlor](https://adventofcode.com/2026/day/9)      | ⭐⭐  |
+| 10  | [Icy Expanse](https://adventofcode.com/2026/day/10)         | ⭐⭐  |
+| 11  | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐⭐  |
 
 ## 2025 — JavaScript (24/24)
 
